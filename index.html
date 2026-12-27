@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SparkyEclipseXD</title>
+<meta name="claude:search" content="Personal website of the game developer SparkyEclipseXD. Scrolling turns a blue sky into a solar eclipse over floating block islands. Lists the Roblox projects Rapture-X and Clover Battlegrounds with 3D block models you can spin, plus skills in Luau, Java, Roblox Studio and Blender. Also called a dev portfolio.">
+<meta name="description" content="SparkyEclipseXD is a Roblox game developer and Minecraft client developer working in Luau and Java.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SparkyEclipseXD">
+<meta property="og:description" content="Roblox game developer and Minecraft client developer, working in Luau and Java.">
+<meta property="og:url" content="https://sparkyeclipsexd.github.io/">
+<meta property="og:image" content="https://sparkyeclipsexd.github.io/assets/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A solar eclipse behind a floating castle built out of blue blocks">
+<link rel="canonical" href="https://sparkyeclipsexd.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0062ff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230062ff'/%3E%3Ccircle cx='16' cy='17' r='10' fill='%23fff'/%3E%3Ccircle cx='14.500' cy='18.500' r='8.800' fill='%23050b1f'/%3E%3Cpath d='M23 3l1.500 5.500L30 10l-5.500 1.500L23 17l-1.500-5.500L16 10l5.500-1.500z' fill='%2322e6ff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="stick">
+    <div class="night"></div>
+    <div class="stars"></div>
+    <div class="eclipse" aria-hidden="true">
+      <div class="glow"></div>
+      <svg class="corona" viewBox="-300 -300 600 600"></svg>
+      <div class="disc"><div class="moon"></div></div>
+      <svg class="spark" viewBox="-50 -50 100 100"><path d="M0-50Q4-4 50 0Q4 4 0 50Q-4 4-50 0Q-4-4 0-50Z"/></svg>
+    </div>
+    <div class="clouds back" aria-hidden="true"></div>
+    <canvas id="isles" aria-hidden="true"></canvas>
+    <div class="clouds front" aria-hidden="true"></div>
+    <nav class="wrap" aria-label="Main">
+      <a class="mark" href="#top" aria-label="Back to top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="15" cy="18" r="11" fill="#fff"/><circle cx="13.300" cy="19.700" r="9.600" fill="#050b1f"/><path d="M24 1l1.700 6.300L32 9l-6.300 1.700L24 17l-1.700-6.300L16 9l6.300-1.700z" fill="#fff"/></svg></a>
+      <a href="#projects">Projects</a><a href="#skills">Skills</a>
+    </nav>
+    <div class="say wrap">
+      <h1>SparkyEclipseXD</h1>
+      <p>I'm a Roblox game developer and Minecraft client developer, working in Luau and Java.</p>
+      <a class="btn" href="#projects">View projects</a>
+    </div>
+    <div class="edge" data-puff="#0a1c52,#050b1f"></div>
+  </div>
+</header>
+
+<main>
+<section class="projects" id="projects">
+  <div class="stars"></div>
+  <div class="wrap">
+    <h2>Projects</h2>
+    <article class="project rapture">
+      <div class="words"><h3>Rapture-X</h3><p class="role">Owner and developer</p><p>My own Roblox project.</p><p class="hint">Drag to spin it.<span> Tap to break it.</span></p></div>
+      <canvas id="rapture" role="img" aria-label="A floating block island with a giant glowing X above it"></canvas>
+    </article>
+    <article class="project clover">
+      <canvas id="clover" role="img" aria-label="An open block-built grimoire with a four-leaf clover floating above its pages"></canvas>
+      <div class="words"><h3>Clover Battlegrounds</h3><p class="role">Developer</p><p>A Roblox battlegrounds fighter built around grimoire magic.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="edge" data-puff="#1b63d8,#8fe9ff,#f3fbff"></div>
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="hype">
+      <img src="assets/luau.svg" alt="">
+      <canvas id="luau" role="img" aria-label="The Luau logo built out of blocks"></canvas>
+      <div class="luau"><h3>Luau</h3><p>For scripting my Roblox games.</p></div>
+      <svg class="wide" viewBox="0 0 1200 560" role="img" aria-label="Hand-drawn arrows pointing at Luau: W language, goat, best coding language, no glaze, easy W, peak">
+        <text x="20" y="120" font-size="50" transform="rotate(-6 20 120)">W LANGUAGE</text><path pathLength="1" d="M150 142C146 196 178 232 246 244"/><path pathLength="1" d="M226 226L246 244L221 255"/>
+        <text x="640" y="104" font-size="104" transform="rotate(-6 640 104)">GOAT</text><path pathLength="1" d="M624 74C560 66 528 98 530 156"/><path pathLength="1" d="M513 138L530 156L545 136"/>
+        <text x="975" y="196" font-size="58" transform="rotate(5 975 196)">BEST CL</text><path pathLength="1" d="M1066 222C1064 260 1034 280 976 276"/><path pathLength="1" d="M996 260L976 276L998 291"/>
+        <text x="900" y="452" font-size="62" transform="rotate(-5 900 452)">NO GLAZE</text><path pathLength="1" d="M1044 384C1040 350 1014 334 972 332"/><path pathLength="1" d="M992 316L972 332L993 347"/>
+        <text x="40" y="478" font-size="72" transform="rotate(-7 40 478)">PEAK</text><path pathLength="1" d="M130 398C136 356 176 334 240 330"/><path pathLength="1" d="M219 317L240 330L222 347"/>
+        <text x="446" y="530" font-size="60" transform="rotate(4 446 530)">EASY W</text><path pathLength="1" d="M430 516C378 512 350 480 350 432"/><path pathLength="1" d="M335 451L350 432L366 450"/>
+      </svg>
+      <svg class="small" viewBox="0 0 360 440" role="img" aria-label="Hand-drawn arrows pointing at Luau: W language, goat, best coding language, no glaze, easy W, peak">
+        <text x="2" y="50" font-size="25" transform="rotate(-6 2 50)">W LANGUAGE</text><path pathLength="1" d="M52 62C46 88 50 106 68 124"/><path pathLength="1" d="M67 111L68 124L55 121"/>
+        <text x="222" y="60" font-size="50" transform="rotate(-6 222 60)">GOAT</text><path pathLength="1" d="M266 72C264 96 256 112 238 126"/><path pathLength="1" d="M241 113L238 126L251 125"/>
+        <text x="246" y="286" font-size="27" transform="rotate(5 246 286)">BEST CL</text><path pathLength="1" d="M304 262C310 240 306 226 294 212"/><path pathLength="1" d="M307 217L294 212L294 226"/>
+        <text x="204" y="376" font-size="33" transform="rotate(-5 204 376)">NO GLAZE</text><path pathLength="1" d="M240 342C240 320 232 304 214 290"/><path pathLength="1" d="M228 292L214 290L218 303"/>
+        <text x="4" y="362" font-size="38" transform="rotate(-7 4 362)">PEAK</text><path pathLength="1" d="M48 322C44 298 48 280 60 264"/><path pathLength="1" d="M47 269L60 264L62 278"/>
+        <text x="92" y="424" font-size="31" transform="rotate(3 92 424)">EASY W</text><path pathLength="1" d="M138 392C142 350 134 314 118 280"/><path pathLength="1" d="M114 294L118 280L130 288"/>
+      </svg>
+    </div>
+    <div class="java">
+      <div class="lang"><img src="assets/java.svg" alt=""><div><h3>Java</h3><p>For building Minecraft clients.</p></div></div>
+      <canvas id="cup" role="img" aria-label="A coffee cup built out of blocks, with steam rising"></canvas>
+    </div>
+    <div class="also"><p>I also work with</p><span><img src="assets/roblox-studio.svg" alt="">Roblox Studio</span><span><img src="assets/blender.svg" alt="">Blender</span></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="edge flip" data-puff="#8fe9ff,#f3fbff"></div>
+  <div class="clouds" aria-hidden="true"></div>
+  <div class="wrap"><b>SparkyEclipseXD</b><span>Not affiliated with Roblox or Mojang.</span></div>
+</footer>
+<script src="scene.js"></script>
+</body>
+</html>
