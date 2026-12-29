@@ -62,6 +62,13 @@ h1{font-size:clamp(40px,7.3vw,122px);font-weight:800;letter-spacing:-.045em}
 .project p:not(.role){text-wrap:balance}
 .project .hint{font-size:17px;margin-top:22px;color:#8fb0e6}
 
+.projects h2{margin-bottom:34px}
+.shot{display:block;max-width:520px;margin-top:26px;color:var(--white);text-decoration:none;font-weight:600}
+.shot img{width:100%;height:auto;border-radius:18px;box-shadow:0 7px 0 #0043b8;transition:transform .15s,box-shadow .15s}
+.shot span{display:inline-flex;align-items:center;min-height:52px;margin-top:22px;padding:0 28px;border-radius:16px;background:var(--blue)}
+.shot:hover img{transform:translateY(-3px);box-shadow:0 10px 0 #0043b8}
+.shot:hover span{background:#1a75ff}
+
 .skills{position:relative;background:var(--white);color:var(--navy);padding-block:clamp(40px,4vw,64px) clamp(110px,14vw,210px)}
 .skills>.edge{inset:auto 0 calc(100% - 1px);height:clamp(90px,13vw,200px)}
 .hype{position:relative;container-type:inline-size;margin-top:8px}
@@ -113,7 +120,6 @@ footer span{font-size:16px;font-weight:500}
   .hype path{stroke-width:3.500}
   .hype>img{left:9%;top:31%;width:29%}
   .hype>canvas{left:-1%;top:20.5%;width:48%}
-  .projects h2{margin-bottom:34px}
   .back svg:nth-child(2){display:none}
   .luau{left:43%;top:31%}
   .luau h3{font-size:22cqw}
